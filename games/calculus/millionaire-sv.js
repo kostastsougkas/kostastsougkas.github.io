@@ -395,11 +395,11 @@ const translations={
     "q": "Var ligger en tangent till en deriverbar funktion som är konkav uppåt, i förhållande till kurvan?",
     "a": [
       "Ovanför kurvan",
-      "Under kurvan",
+      "På eller under kurvan",
       "Alltid på x-axeln",
       "Alltid vertikalt genom kurvan"
     ],
-    "why": "En deriverbar funktion som är konkav uppåt ligger på eller ovanför var och en av sina tangenter. Tangenten ligger alltså under kurvan och rör vid den i tangeringspunkten."
+    "why": "Grafen till en deriverbar funktion som är konkav uppåt ligger på eller ovanför varje tangent. Grafen och tangenten sammanfaller i tangeringspunkten och kan även sammanfalla längs en hel sträcka."
   },
   "h41": {
     "q": "Vad garanteras för en kontinuerlig funktion på ett slutet intervall [a,b]?",
