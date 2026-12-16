@@ -527,12 +527,12 @@ const bank={
           "q": "Where does a tangent line to a differentiable concave-up function lie relative to the curve?",
           "a": [
             "Above the curve",
-            "Below the curve",
+            "On or below the curve",
             "Always on the x-axis",
             "Always vertically through it"
           ],
           "correct": 1,
-          "why": "A differentiable concave-up function lies on or above each of its tangent lines, so a tangent line lies below the curve and touches it at the point of tangency.",
+          "why": "A differentiable concave-up function lies on or above each of its tangent lines, with equality at the point of tangency and possibly along a straight segment.",
           "topic": "tangent-geometry"
         }
       ],
