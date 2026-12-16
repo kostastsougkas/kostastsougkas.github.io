@@ -13,7 +13,7 @@
  const fn=(name,body)=>`<mi>${name}</mi>${op('(')}${v}${op(')')}${op('=')}${body}`,txt=x=>String(x).replace(/-/g,'−'),stack=(...lines)=>math(`<mtable>${lines.map(line=>`<mtr><mtd>${line}</mtd></mtr>`).join('')}</mtable>`);
  const ln=x=>row(`<mi mathvariant="normal">ln</mi>${op('(')}${n(x)}${op(')')}`),exp=exponent=>`<msup><mi>e</mi>${row(exponent)}</msup>`;
  const multiply=(coefficient,body)=>coefficient===1?body:coefficient===-1?op('−')+body:n(coefficient)+body;
- const signedTerm=(coefficient,body)=>!coefficient?'':op(coefficient<0?'−':'+')+(Math.abs(coefficient)===1?'':n(Math.abs(coefficient)))+body;
+ const signedTerm=(coefficient,body)=>!coefficient?'':op(coefficient<0?'−':'+')+(body && Math.abs(coefficient)===1?'':n(Math.abs(coefficient)))+body;
 
  function make(type,r=Math.random){
   let a,b,c,d,p,q,answer,html,solution,params,prompt,target,degree;
